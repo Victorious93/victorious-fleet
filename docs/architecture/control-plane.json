@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "scope": "core control-plane roles only; not an exhaustive fleet roster",
+  "components": {
+    "victorlinux": {
+      "repo": "Victorious93/VictorLinux",
+      "owns": [
+        "fleet_job_scheduling",
+        "fleet_job_state",
+        "local_inference"
+      ]
+    },
+    "droidcommand": {
+      "repo": "Victorious93/droidcommand-AI",
+      "owns": [
+        "android_execution_policy",
+        "android_tool_execution",
+        "android_worker_identity"
+      ]
+    },
+    "victorbots": {
+      "repo": "Victorious93/VictorBots",
+      "owns": [
+        "bot_profiles",
+        "bot_conversations",
+        "team_coordination"
+      ]
+    },
+    "victorsms": {
+      "repo": "Victorious93/victorsms",
+      "owns": [
+        "message_transport",
+        "message_send_consent"
+      ]
+    },
+    "file-manager": {
+      "repo": "Victorious93/File-Manager",
+      "owns": [
+        "file_access_grants",
+        "file_operations"
+      ]
+    },
+    "victorsuite": {
+      "repo": "Victorious93/VictorSuite",
+      "owns": [
+        "terminal_execution"
+      ]
+    },
+    "mesh": {
+      "repo": "Victorious93/victorious-mesh",
+      "owns": [
+        "private_network_client"
+      ]
+    },
+    "rustdeskv": {
+      "repo": "Victorious93/rustdeskV",
+      "owns": [
+        "remote_desktop"
+      ]
+    },
+    "fleet-manifest": {
+      "repo": "Victorious93/fleet-manifest",
+      "owns": [
+        "apk_metadata",
+        "apk_trust_pins"
+      ]
+    },
+    "fleet-index": {
+      "repo": "Victorious93/victorious-fleet",
+      "owns": [
+        "architecture_registry"
+      ]
+    }
+  },
+  "planned_shared_services": {
+    "project_knowledge": "victorlinux",
+    "skill_catalog": "fleet-index",
+    "work_routing": "victorlinux"
+  },
+  "rules": {
+    "standalone_apps": true,
+    "cloud_opt_in": true,
+    "device_consent_authoritative": true,
+    "one_active_scheduler_per_fleet": true
+  }
+}
