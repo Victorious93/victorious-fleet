@@ -20,6 +20,8 @@ Separate apps. One controller. Shared fleet standards.
 
 ## Overview
 
+**Core architecture:** [Unified control plane (ADR-001)](docs/architecture/ADR-001-control-plane.md) · [Machine-readable ownership registry](docs/architecture/control-plane.json). This is a proposed ownership contract, not runtime verification or a complete app roster.
+
 This repository is the **index** for Don Victor’s Victorious fleet. It does not vendor app source; it records canonical submodule URLs so agents and humans can clone the whole set (where access allows).
 
 | Role | Detail |
