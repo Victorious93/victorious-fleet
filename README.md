@@ -68,6 +68,22 @@ This repository is the **index** for Don Victor’s Victorious fleet. It does no
 🔒 = private repo (submodule URL recorded; clone needs access). VictoryPed and victortrade are private. victormodem and victorops-zombies are public.
 VictorTrade (private 🔒), VictorMango, and VictorTaskbar were added as submodules on Oct 27.
 
+### VictorSuite companions (optional, not submodules)
+
+[VictorSuite](https://github.com/Victorious93/VictorSuite) can work with seven optional companion apps, which are Victorious forks of the Termux plugin apps. **None of them is required**, and each companion is its own app. They are listed here for visibility only and are **not** added as submodules, so `.gitmodules` is unchanged. Details: [VictorSuite companion ecosystem](https://github.com/Victorious93/VictorSuite/blob/main/docs/COMPANION_ECOSYSTEM.md).
+
+| Companion | Package id | Built into VictorSuite | Status |
+|:--|:--|:--|:--|
+| [VictorX11](https://github.com/Victorious93/VictorX11) | `com.termux.x11` | No | public fork; no GitHub Release; not device-tested |
+| [VictorGUI](https://github.com/Victorious93/VictorGUI) | `com.termux.gui` | No | public fork; no GitHub Release; not device-tested |
+| [VictorFloat](https://github.com/Victorious93/VictorFloat) | `com.termux.window` | No | public fork; no GitHub Release; not device-tested |
+| [VictorWidget](https://github.com/Victorious93/VictorWidget) | `com.termux.widget` | Yes (standalone app stays optional) | public fork; no GitHub Release; not device-tested |
+| [VictorBoot](https://github.com/Victorious93/VictorBoot) | `com.termux.boot` | Yes (standalone app stays optional) | public fork; no GitHub Release; not device-tested |
+| [VictorStyling](https://github.com/Victorious93/VictorStyling) | `com.termux.styling` | Yes (standalone app stays optional) | public fork; no GitHub Release; not device-tested |
+| [VictorAPI](https://github.com/Victorious93/VictorAPI) | `com.termux.api` | Yes (standalone app stays optional) | public fork; no GitHub Release; not device-tested |
+
+Package ids are the upstream Termux ids, as listed in VictorSuite's companion catalog. Checked Dec 10, 2026: all seven repos are public forks with 0 GitHub Releases. A shared-user Termux plugin must be signed with the same key as VictorSuite; signing and device compatibility are still unverified.
+
 ## Structure
 
 ```text
