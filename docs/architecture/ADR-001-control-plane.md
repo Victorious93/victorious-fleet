@@ -16,7 +16,7 @@ Reuse the existing fleet, rather than introduce Hermes/Grok Bot or a second coor
 | Private connectivity / desktop control | Victorious Mesh / RustDeskV respectively |
 | APK metadata and signing trust | fleet-manifest |
 
-Sources: [coordinator contract](https://github.com/Victorious93/VictorLinux/blob/main/fleet/docs/FLEET.md), [Android worker](https://github.com/Victorious93/droidcommand-AI/blob/main/docs/FLEET_WORKER.md), [VictorBots](https://github.com/Victorious93/VictorBots), [VictorSMS](https://github.com/Victorious93/victorsms), [File-Manager](https://github.com/Victorious93/File-Manager), [release feed](https://github.com/Victorious93/fleet-manifest). Documentation is not evidence of live-device operation.
+Sources: [coordinator contract](https://github.com/Victorious93/VictorLinux/blob/main/fleet/docs/FLEET.md), [Android worker](https://github.com/Victorious93/droidcommand-AI/blob/main/docs/FLEET_WORKER.md), [VictorBots](https://github.com/Victorious93/VictorBots), [VictorSMS](https://github.com/Victorious93/victorsms), [File-Manager](https://github.com/Victorious93/VictorFiles), [release feed](https://github.com/Victorious93/fleet-manifest). Documentation is not evidence of live-device operation.
 
 ## Integration constraints
 - One active coordinator per enrolled fleet. A phone never becomes a competing scheduler. A VPS may host an explicitly migrated coordinator, not an uncoordinated replica. Existing local Android use is independent.
