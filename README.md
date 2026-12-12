@@ -42,7 +42,7 @@ This repository is the **index** for Don Victor’s Victorious fleet. It does no
 | <img src="assets/logos/pentest-swarm-logo.png" width="40" alt="" /> | [Pentest-Swarm-AI](https://github.com/Victorious93/Pentest-Swarm-AI) | `ai.pentestswarm.companion` | CI green [Likely] | submodule |
 | <img src="assets/logos/edl-commander-logo.png" width="40" alt="" /> | [EDL-Commander](https://github.com/Victorious93/EDL-Commander) | `ai.edlcommander.companion` | scaffold / CI | submodule |
 | <img src="assets/logos/rootforge-logo.png" width="40" alt="" /> | [rootforge-os](https://github.com/Victorious93/rootforge-os) | `ai.rootforge.os` | CI green | submodule |
-| <img src="assets/logos/file-manager-logo.png" width="40" alt="" /> | [File-Manager](https://github.com/Victorious93/File-Manager) | `ai.victorious.filemanager` | CI green (rename landed) | submodule |
+| <img src="assets/logos/file-manager-logo.png" width="40" alt="" /> | [File-Manager](https://github.com/Victorious93/VictorFiles) | `ai.victorious.filemanager` | CI green (rename landed) | submodule |
 | <img src="assets/logos/victorious-keyboard-logo.png" width="40" alt="" /> | [Victorious-Keyboard](https://github.com/Victorious93/Victorious-Keyboard) | `com.victorious.keyboard` | CI green / merging | submodule |
 | <img src="assets/logos/victorious-flash-logo.png" width="40" alt="" /> | [victorious-flash](https://github.com/Victorious93/victorious-flash) | `com.victorious.flash.android` | CI green (desktop) | submodule |
 | <img src="assets/logos/victorious-mesh-logo.png" width="40" alt="" /> | [victorious-mesh](https://github.com/Victorious93/victorious-mesh) | `com.victorious.mesh` | CI green | submodule |

@@ -24,7 +24,7 @@
 	url = https://github.com/Victorious93/pyra-claw.git
 [submodule "apps/File-Manager"]
 	path = apps/File-Manager
-	url = https://github.com/Victorious93/File-Manager.git
+	url = https://github.com/Victorious93/VictorFiles.git
 [submodule "apps/Victorious-Keyboard"]
 	path = apps/Victorious-Keyboard
 	url = https://github.com/Victorious93/Victorious-Keyboard.git
