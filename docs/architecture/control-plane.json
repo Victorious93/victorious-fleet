@@ -34,7 +34,7 @@
       ]
     },
     "file-manager": {
-      "repo": "Victorious93/File-Manager",
+      "repo": "Victorious93/VictorFiles",
       "owns": [
         "file_access_grants",
         "file_operations"
