@@ -31,10 +31,10 @@ The repo is **public**.
 2. Add a row to the README's Apps table: logo in `assets/logos/`, link, package id, status from fleet-manifest, type.
 3. If the app owns a control-plane responsibility, add it to `control-plane.json` and run the check script.
 
-## Open question for the owner (2026-12-12)
+## Standalone apps kept out
 
-The owner has said MatchVictorious and VictoryPed are standalone apps with no ties to any fleet application. Both
-are still listed here as submodules (`apps/MatchVictorious`, `apps/VictoryPed`). Ask before removing or keeping them.
+MatchVictorious and VictoryPed are standalone apps with no ties to the fleet (owner, 2026-12-12). Do not add them
+to this index.
 
 ---
 *Victorious Framework*
