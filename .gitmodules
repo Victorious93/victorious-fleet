@@ -10,9 +10,6 @@
 [submodule "apps/Victorious-Browser"]
 	path = apps/Victorious-Browser
 	url = https://github.com/Victorious93/victorious-browser.git
-[submodule "apps/VictorLink64"]
-	path = apps/VictorLink64
-	url = https://github.com/Victorious93/VictorLink64.git
 [submodule "apps/Victorious-Mesh"]
 	path = apps/Victorious-Mesh
 	url = https://github.com/Victorious93/victorious-mesh.git
@@ -52,9 +49,6 @@
 [submodule "apps/VictorSpoof"]
 	path = apps/VictorSpoof
 	url = https://github.com/Victorious93/victorspoof.git
-[submodule "apps/VictorOps-Zombies"]
-	path = apps/VictorOps-Zombies
-	url = https://github.com/Victorious93/victorops-zombies.git
 [submodule "apps/droidcommand-AI"]
 	path = apps/droidcommand-AI
 	url = https://github.com/Victorious93/droidcommand-AI.git
