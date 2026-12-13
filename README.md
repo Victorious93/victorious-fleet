@@ -55,8 +55,6 @@ This repository is the **index** for Don Victor’s Victorious fleet. It does no
 | <img src="assets/logos/kyc-auditlab-logo.png" width="40" alt="" /> | [KYC-AuditLab](https://github.com/Victorious93/KYC-AuditLab) | `com.identityshield.companion` | blocked (policy hold) | submodule |
 | <img src="assets/logos/bakerpi-logo.png" width="40" alt="" /> | [BakerPi-Installer](https://github.com/Victorious93/BakerPi-Installer) | n/a (host tool) | CI green | submodule |
 | <img src="assets/logos/fleet-orchestrator-logo.jpg" width="40" alt="" /> | [fleet-manifest](https://github.com/Victorious93/fleet-manifest) | n/a (manifest) | docs / feed | submodule |
-| <img src="assets/logos/matchvictorious-logo.png" width="40" alt="" /> | [matchvictorious](https://github.com/Victorious93/matchvictorious) | `com.victorious.match` | scaffold / planning | submodule |
-| <img src="assets/logos/victorpedigree-logo.png" width="40" alt="" /> | VictoryPed 🔒 | `com.victorious.victoryped` | scaffold / planning | submodule |
 | <img src="assets/logos/victormodem-logo.png" width="40" alt="" /> | [victormodem](https://github.com/Victorious93/victormodem) | hardware (no pkg yet) | planning / scaffold | submodule |
 | <img src="assets/logos/victorops-zombies-logo.jpg" width="40" alt="" /> | [victorops-zombies](https://github.com/Victorious93/victorops-zombies) | `com.victorious.zombie` | scaffold (playable slice; now **public**) | submodule |
 | <img src="assets/logos/pyraclaw-logo.png" width="40" alt="" /> | [pyra-claw](https://github.com/Victorious93/pyra-claw) | `com.victorious.pyraclaw` *(companion)* | planning / scaffold | submodule |
@@ -65,7 +63,7 @@ This repository is the **index** for Don Victor’s Victorious fleet. It does no
 | | [victortaskbar](https://github.com/Victorious93/victortaskbar) | `com.victorious.taskbar` | MVP scaffold with official logo (desktop-style taskbar) | submodule |
 | | victortrade 🔒 | `com.victorious.trade` | scaffold / planning (initial commit) — crypto-bots hub: exchange APIs + self-hosted + on-chain | submodule |
 
-🔒 = private repo (submodule URL recorded; clone needs access). VictoryPed and victortrade are private. victormodem and victorops-zombies are public.
+🔒 = private repo (submodule URL recorded; clone needs access). victortrade is private. victormodem and victorops-zombies are public.
 VictorTrade (private 🔒), VictorMango, and VictorTaskbar were added as submodules on Oct 27.
 
 ### VictorSuite companions (optional, not submodules)
