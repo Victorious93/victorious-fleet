@@ -36,5 +36,8 @@ The repo is **public**.
 MatchVictorious and VictoryPed are standalone apps with no ties to the fleet (owner, 2026-12-12). Do not add them
 to this index.
 
+The gaming repos form a separate group, the **Victorious Arcade** (owner, 2026-12-13): Dolphin-V, Shipwright-Ports-V,
+Vita3K-Android-V, VictorLink64, victorops-zombies, BOZ and any other gaming repo. Do not add them to this index.
+
 ---
 *Victorious Framework*
