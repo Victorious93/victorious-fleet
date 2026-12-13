@@ -50,20 +50,18 @@ This repository is the **index** for Don Victor’s Victorious fleet. It does no
 | <img src="assets/logos/victorsms-logo.png" width="40" alt="" /> | [victorsms](https://github.com/Victorious93/victorsms) | `com.victorious.sms` | CI green / feature-rich (not device-tested) | submodule |
 | <img src="assets/logos/victorlaunch-logo.png" width="40" alt="" /> | [victorlaunch](https://github.com/Victorious93/victorlaunch) | `com.victorious.launch` | CI green | submodule |
 | <img src="assets/logos/victorspoof-logo.png" width="40" alt="" /> | [victorspoof](https://github.com/Victorious93/victorspoof) | `com.victorious.spoof` | scaffold | submodule |
-| <img src="assets/logos/victorlink64-logo.png" width="40" alt="" /> | [VictorLink64](https://github.com/Victorious93/VictorLink64) | `org.victoriousframework.victorlink64` | early beta / public | submodule |
 | <img src="assets/logos/victorsuite-logo.png" width="40" alt="" /> | [VictorSuite](https://github.com/Victorious93/VictorSuite) | `com.termux` | CI green / not device-tested | submodule |
 | <img src="assets/logos/kyc-auditlab-logo.png" width="40" alt="" /> | [KYC-AuditLab](https://github.com/Victorious93/KYC-AuditLab) | `com.identityshield.companion` | blocked (policy hold) | submodule |
 | <img src="assets/logos/bakerpi-logo.png" width="40" alt="" /> | [BakerPi-Installer](https://github.com/Victorious93/BakerPi-Installer) | n/a (host tool) | CI green | submodule |
 | <img src="assets/logos/fleet-orchestrator-logo.jpg" width="40" alt="" /> | [fleet-manifest](https://github.com/Victorious93/fleet-manifest) | n/a (manifest) | docs / feed | submodule |
 | <img src="assets/logos/victormodem-logo.png" width="40" alt="" /> | [victormodem](https://github.com/Victorious93/victormodem) | hardware (no pkg yet) | planning / scaffold | submodule |
-| <img src="assets/logos/victorops-zombies-logo.jpg" width="40" alt="" /> | [victorops-zombies](https://github.com/Victorious93/victorops-zombies) | `com.victorious.zombie` | scaffold (playable slice; now **public**) | submodule |
 | <img src="assets/logos/pyraclaw-logo.png" width="40" alt="" /> | [pyra-claw](https://github.com/Victorious93/pyra-claw) | `com.victorious.pyraclaw` *(companion)* | planning / scaffold | submodule |
 | <img src="assets/logos/victorcam-logo.jpg" width="40" alt="" /> | [victorcam](https://github.com/Victorious93/victorcam) | `com.victorious.cam` | scaffold (OBS-style virtual cam) | submodule |
 | | [victormango](https://github.com/Victorious93/victormango) | `com.victorious.mango` | scaffold (GL.iNet Mango companion; RPC auth real, features stubbed) | submodule |
 | | [victortaskbar](https://github.com/Victorious93/victortaskbar) | `com.victorious.taskbar` | MVP scaffold with official logo (desktop-style taskbar) | submodule |
 | | victortrade 🔒 | `com.victorious.trade` | scaffold / planning (initial commit) — crypto-bots hub: exchange APIs + self-hosted + on-chain | submodule |
 
-🔒 = private repo (submodule URL recorded; clone needs access). victortrade is private. victormodem and victorops-zombies are public.
+🔒 = private repo (submodule URL recorded; clone needs access). victortrade is private. victormodem is public.
 VictorTrade (private 🔒), VictorMango, and VictorTaskbar were added as submodules on Oct 27.
 
 ### VictorSuite companions (optional, not submodules)
