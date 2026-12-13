@@ -13,9 +13,6 @@
 [submodule "apps/VictorLink64"]
 	path = apps/VictorLink64
 	url = https://github.com/Victorious93/VictorLink64.git
-[submodule "apps/VictoryPed"]
-	path = apps/VictoryPed
-	url = https://github.com/Victorious93/VictoryPed.git
 [submodule "apps/Victorious-Mesh"]
 	path = apps/Victorious-Mesh
 	url = https://github.com/Victorious93/victorious-mesh.git
@@ -64,9 +61,6 @@
 [submodule "apps/HackerAI-Commander"]
 	path = apps/HackerAI-Commander
 	url = https://github.com/Victorious93/HackerAI-Commander.git
-[submodule "apps/MatchVictorious"]
-	path = apps/MatchVictorious
-	url = https://github.com/Victorious93/matchvictorious.git
 [submodule "apps/VictorCam"]
 	path = apps/VictorCam
 	url = https://github.com/Victorious93/victorcam.git
