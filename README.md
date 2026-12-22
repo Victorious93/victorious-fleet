@@ -16,6 +16,8 @@
 
 Separate apps. One controller. Shared fleet standards.
 
+[VictorExtensions preview](victor-extensions/README.md) · Offline package validator and examples for VictorRoot, VictorFiles and VictorSuite.
+
 </div>
 
 ## Overview
