@@ -21,3 +21,18 @@ jobs:
           python3 victor_extensions.py --host VictorRoot examples/review.vflow examples/health.vext examples/night.vtheme
           python3 victor_extensions.py --host VictorFiles examples/archive.vext
           python3 victor_extensions.py --host VictorSuite examples/plugins.vflow
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
+      - name: Compile SDK and compare Kotlin with Python
+        working-directory: victor-extensions/kotlin
+        run: gradle --no-daemon build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: victor-extensions-kotlin
+          path: victor-extensions/kotlin/build/libs/*.jar
+          if-no-files-found: error
