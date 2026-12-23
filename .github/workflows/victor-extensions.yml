@@ -14,6 +14,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Check publisher signing using Ubuntu's Python
+        working-directory: victor-extensions
+        run: |
+          /usr/bin/python3 -c 'import cryptography' || sudo apt-get install -y python3-cryptography
+          /usr/bin/python3 publisher_test.py -v
+          echo "PUBLISHER_PYTHON=/usr/bin/python3" >> "$GITHUB_ENV"
       - name: Check validator and example reports
         working-directory: victor-extensions
         run: |
