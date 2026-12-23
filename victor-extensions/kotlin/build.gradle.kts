@@ -2,7 +2,7 @@ plugins {
     kotlin("jvm") version "2.2.21"
 }
 group = "com.victorious"
-version = "0.1.0-preview"
+version = "0.2.0-preview"
 repositories { mavenCentral() }
 kotlin {
     jvmToolchain(17)
@@ -19,5 +19,6 @@ dependencies {
 tasks.test {
     inputs.dir("../examples")
     inputs.file("../victor_extensions.py")
+    inputs.files("../publisher.py", "../publisher_test.py")
     testLogging { events("passed", "failed") }
 }
