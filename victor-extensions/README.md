@@ -18,7 +18,7 @@ Try omitting health.vext in the first review. The CLI reports the missing depend
 
 ## Kotlin SDK
 
-The [Kotlin reader](kotlin/) exposes typed cards, themes and flows. It targets JVM 8 bytecode. Build with JDK 17, Gradle 8.14.3 and Python 3.10+ for interoperability tests. From victor-extensions, run
+The [Kotlin reader](kotlin/) exposes typed cards, themes and flows. It targets JVM 8 bytecode. Build with JDK 17, Gradle 8.14.3 and Python 3.10+ with cryptography for interoperability tests. From victor-extensions, run
 
 ```sh
 cd kotlin
@@ -30,7 +30,7 @@ gradle --no-daemon run
 The [standalone consumer](kotlin/consumer/src/main/kotlin/Review.kt) checks the built JAR with all three host names. The CI artifact contains a thin JAR. A Kotlin app using the JAR needs Gson 2.13.2 on its classpath. For a Gradle Kotlin DSL app, put the JAR in the app module’s libs directory and add the following to dependencies.
 
 ```kotlin
-implementation(files("libs/victor-extensions-0.1.0-preview.jar"))
+implementation(files("libs/victor-extensions-0.2.0-preview.jar"))
 implementation("com.google.code.gson:gson:2.13.2")
 ```
 
@@ -73,6 +73,10 @@ An extension declares a title using the same label rules and one source matching
 | VictorSuite | plugins.summary, toolbox.summary | Compare requirements with the local plugin inventory before enabling anything. |
 
 Review 1–128 packages for one host. Supply dependencies explicitly. Reject missing or duplicate IDs, version mismatches and cycles. Dependencies cannot transfer permissions to dependents. The report always has publisherVerified false and an empty grants array. Retain existing native module formats separately.
+
+## Publisher review and one-use consent
+
+See [Publisher review](PUBLISHERS.md) for detached signatures and the Kotlin PublisherSession API. Existing unsigned review APIs remain inspection-only.
 
 ## Before runtime adoption
 
