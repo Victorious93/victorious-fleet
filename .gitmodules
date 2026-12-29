@@ -67,3 +67,6 @@
 [submodule "apps/VictorTaskbar"]
 	path = apps/VictorTaskbar
 	url = https://github.com/Victorious93/victortaskbar.git
+[submodule "apps/VictorVault"]
+	path = apps/VictorVault
+	url = https://github.com/Victorious93/VictorVault.git
