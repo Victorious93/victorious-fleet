@@ -62,9 +62,10 @@ This repository is the **index** for the Victorious fleet. It does not vendor ap
 | | [victormango](https://github.com/Victorious93/victormango) | `com.victorious.mango` | scaffold (GL.iNet Mango companion; RPC auth real, features stubbed) | submodule |
 | | [victortaskbar](https://github.com/Victorious93/victortaskbar) | `com.victorious.taskbar` | MVP scaffold with official logo (desktop-style taskbar) | submodule |
 | | victortrade 🔒 | `com.victorious.trade` | scaffold / planning (initial commit) — crypto-bots hub: exchange APIs + self-hosted + on-chain | submodule |
+| | [VictorVault](https://github.com/Victorious93/VictorVault) | `com.victorious.vault` | Phase 1 offline vault, CI green / not device-tested; not security-reviewed, test logins only (from the VictorVault README, Dec 29; not yet in fleet-manifest) | submodule |
 
 🔒 = private repo (submodule URL recorded; clone needs access). victortrade is private. victormodem is public.
-VictorTrade (private 🔒), VictorMango, and VictorTaskbar were added as submodules on Oct 27.
+VictorTrade (private 🔒), VictorMango, and VictorTaskbar were added as submodules on Oct 27. VictorVault (offline password manager, GPL-3.0) was added on Dec 29, 2026.
 
 ### VictorSuite companions (optional, not submodules)
 
@@ -96,6 +97,7 @@ victorious-fleet/
     ├── VictorMango/       # submodule (victormango)
     ├── VictorTaskbar/     # submodule (victortaskbar)
     ├── VictorTrade/       # submodule (victortrade, private)
+    ├── VictorVault/       # submodule (VictorVault)
     ├── …
 ```
 
