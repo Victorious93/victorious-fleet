@@ -37,7 +37,7 @@ This repository is the **index** for the Victorious fleet. It does not vendor ap
 
 ### Victor Assistant and the fleet
 
-The [personal AI plan](https://github.com/Victorious93/droidcommand-AI/pull/638) keeps Victor Assistant inside DroidCommand AI. **VictorOS** is reserved for the proposed experience across apps. It has no new installation requirement or control authority.
+The [personal AI plan](https://github.com/Victorious93/droidcommand-AI/blob/main/docs/VICTOR_ASSISTANT.md) keeps Victor Assistant inside DroidCommand AI. **VictorOS** is reserved for the proposed experience across apps. It has no new installation requirement or control authority.
 
 | Responsibility | Owner |
 |---|---|
@@ -47,7 +47,11 @@ The [personal AI plan](https://github.com/Victorious93/droidcommand-AI/pull/638)
 | Schedule fleet jobs, evaluate models and coordinate approved training | VictorLinux |
 | Provide optional specialist help, terminal access and home shortcuts | VictorBots, VictorSuite and VictorLaunch respectively |
 
-**Fleet Guide.** On builds with Memory Vault, open Victor Assistant, select a topic and save a note. Select an imported local model to ask one question with that note. A saved preference gives no app permissions. Pairing a device does not transfer the personal profile. Apprentice Mode, Skill Library, Personality Studio, Dream Mode and cross-device profile transfer remain planned. Keep reviewed memories, reusable skills and training examples independently removable.
+**Fleet Guide.** On builds with Memory Vault, open Victor Assistant, select a topic and save a note. Select an imported local model to ask one question with that note. A saved preference gives no app permissions. Pairing a device does not transfer the personal profile.
+
+**Teach a task.** On builds with [Apprentice Mode](https://github.com/Victorious93/droidcommand-AI/pull/640), open **Victor Assistant → Apprentice Mode → Try a pull request example**. Check the proposed steps, correct the stop rule and review the draft. Reject it or save it on the phone. To rehearse, select a local model first, then reopen the lesson and try a fictional case where the tested commit is out of date. Victor should ask for current results. This exercise has no repository access and cannot execute a workflow.
+
+Typed demonstrations and practice remain separate from model training. Passive observation, the planned Skill Library, Personality Studio, Dream Mode and cross-device profile transfer still need work.
 
 ## Apps
 
