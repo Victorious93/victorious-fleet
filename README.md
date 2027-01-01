@@ -57,7 +57,8 @@ This repository is the **index** for the Victorious fleet. It does not vendor ap
 | <img src="assets/logos/bakerpi-logo.png" width="40" alt="" /> | [BakerPi-Installer](https://github.com/Victorious93/BakerPi-Installer) | n/a (host tool) | CI green | submodule |
 | <img src="assets/logos/fleet-orchestrator-logo.jpg" width="40" alt="" /> | [fleet-manifest](https://github.com/Victorious93/fleet-manifest) | n/a (manifest) | docs / feed | submodule |
 | <img src="assets/logos/victormodem-logo.png" width="40" alt="" /> | [victormodem](https://github.com/Victorious93/victormodem) | hardware (no pkg yet) | planning / scaffold | submodule |
-| <img src="assets/logos/pyraclaw-logo.png" width="40" alt="" /> | [pyra-claw](https://github.com/Victorious93/pyra-claw) | `com.victorious.pyraclaw` *(companion)* | planning / scaffold | submodule |
+| <img src="assets/logos/pyraclaw-logo.png" width="40" alt="" /> | [pyra-claw](https://github.com/Victorious93/pyra-claw) | `com.victorious.pyraclaw` *(companion)* | hardware previews built, bench tests pending | submodule |
+| Hardware | [VictorKVM](https://github.com/Victorious93/VictorKVM) | n/a (appliance) | [private server preview](https://github.com/Victorious93/VictorKVM/blob/main/ROADMAP.md) | submodule |
 | <img src="assets/logos/victorcam-logo.jpg" width="40" alt="" /> | [victorcam](https://github.com/Victorious93/victorcam) | `com.victorious.cam` | scaffold (OBS-style virtual cam) | submodule |
 | | [victormango](https://github.com/Victorious93/victormango) | `com.victorious.mango` | scaffold (GL.iNet Mango companion; RPC auth real, features stubbed) | submodule |
 | | [victortaskbar](https://github.com/Victorious93/victortaskbar) | `com.victorious.taskbar` | MVP scaffold with official logo (desktop-style taskbar) | submodule |
