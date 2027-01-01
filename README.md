@@ -35,6 +35,20 @@ This repository is the **index** for the Victorious fleet. It does not vendor ap
 
 > Status labels below are taken from [fleet-manifest/ROADMAP.md](https://github.com/Victorious93/fleet-manifest/blob/main/ROADMAP.md) (synced Oct 27, 2026) and have **not** been re-verified in this README pass. Submodule pointers were last updated 30 October 2026. Package IDs prefer **build.gradle(.kts) `applicationId`** when present.
 
+### Victor Assistant and the fleet
+
+The [personal AI plan](https://github.com/Victorious93/droidcommand-AI/pull/638) keeps Victor Assistant inside DroidCommand AI. **VictorOS** is reserved for the proposed experience across apps. It has no new installation requirement or control authority.
+
+| Responsibility | Owner |
+|---|---|
+| Review personal notes, demonstrate a task and approve a lesson | Victor Assistant |
+| Check Android permissions and perform approved actions | DroidCommand AI on the target phone |
+| Operate the physical command center and rack | PyraClaw |
+| Schedule fleet jobs, evaluate models and coordinate approved training | VictorLinux |
+| Provide optional specialist help, terminal access and home shortcuts | VictorBots, VictorSuite and VictorLaunch respectively |
+
+**Fleet Guide.** On builds with Memory Vault, open Victor Assistant, select a topic and save a note. Select an imported local model to ask one question with that note. A saved preference gives no app permissions. Pairing a device does not transfer the personal profile. Apprentice Mode, Skill Library, Personality Studio, Dream Mode and cross-device profile transfer remain planned. Keep reviewed memories, reusable skills and training examples independently removable.
+
 ## Apps
 
 | | App | Package id | Status | Type |
